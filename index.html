@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Staking Multi-Token Personalizada</title>
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Hola Vale tu calculadora de Recompensas de Staking para Múltiples Tokens</h1>
+  <form id="stakingForm">
+    <label>Número de días (ej. 365 para un año):</label><br>
+    <input type="number" id="dias" value="365" required><br><br>
+
+    <h2>Tokens</h2>
+    <div id="tokensContainer">
+      <!-- Campos para tokens se generarán dinámicamente -->
+    </div>
+    <button type="button" id="addTokenBtn">Añadir Token</button><br><br>
+    <button type="button" id="updatePricesBtn">Actualizar Precios Reales</button><br><br>
+
+    <button type="submit">Calcular y Graficar</button>
+  </form>
+
+  <h2>Resultados</h2>
+  <div id="resultados"></div>
+
+  <canvas id="stakingChart" width="400" height="200"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
